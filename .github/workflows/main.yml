@@ -5,8 +5,8 @@ on:
 
 jobs:
   secure-rdp:
-    runs-on: windows-latest
-    timeout-minutes: 3600
+    runs-on: [self-hosted, windows]
+    timeout-minutes: 10080000
 
     steps:
       - name: Configure Core RDP Settings
